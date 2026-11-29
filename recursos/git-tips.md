@@ -20,3 +20,5 @@ git push origin nombre-rama
 
 ## 7. Consultar el historial
 git log --oneline --graph --all
+
+GitHub: @Walter-ux-byte
